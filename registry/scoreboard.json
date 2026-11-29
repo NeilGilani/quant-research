@@ -12,11 +12,11 @@
       "file": "buy_and_hold.py",
       "oos_start": "2022-01-03",
       "oos_days": 1230,
-      "oos_return": 0.6241992153338256,
-      "sharpe": 0.6532630561657572,
-      "max_drawdown": -0.2450392813446709,
-      "benchmark_return": 0.6243617059507667,
-      "benchmark_sharpe": 0.6533800261086474,
+      "oos_return": 0.6241993259037064,
+      "sharpe": 0.6532632870984035,
+      "max_drawdown": -0.24503929800566882,
+      "benchmark_return": 0.6243618165095803,
+      "benchmark_sharpe": 0.6533802570197075,
       "status": "benchmark"
     },
     {
@@ -28,11 +28,11 @@
       "file": "mean_reversion.py",
       "oos_start": "2022-01-03",
       "oos_days": 1230,
-      "oos_return": -0.04030700675557641,
-      "sharpe": 0.03940993343797477,
-      "max_drawdown": -0.2835647111408147,
-      "benchmark_return": 0.6243617059507667,
-      "benchmark_sharpe": 0.6533800261086474,
+      "oos_return": -0.04030455484266793,
+      "sharpe": 0.03941286439764386,
+      "max_drawdown": -0.2835635558820073,
+      "benchmark_return": 0.6243618165095803,
+      "benchmark_sharpe": 0.6533802570197075,
       "status": "trailed benchmark"
     },
     {
@@ -44,11 +44,11 @@
       "file": "sma_crossover.py",
       "oos_start": "2022-01-03",
       "oos_days": 1230,
-      "oos_return": 0.04550775714685251,
-      "sharpe": 0.14023609043091403,
-      "max_drawdown": -0.32892517960452805,
-      "benchmark_return": 0.6243617059507667,
-      "benchmark_sharpe": 0.6533800261086474,
+      "oos_return": 0.04550828822193487,
+      "sharpe": 0.14023667208062915,
+      "max_drawdown": -0.3289255052536527,
+      "benchmark_return": 0.6243618165095803,
+      "benchmark_sharpe": 0.6533802570197075,
       "status": "trailed benchmark"
     },
     {
@@ -60,11 +60,11 @@
       "file": "ts_momentum.py",
       "oos_start": "2022-01-03",
       "oos_days": 1230,
-      "oos_return": 0.2143467948328217,
-      "sharpe": 0.3146600296349057,
-      "max_drawdown": -0.2750929678903524,
-      "benchmark_return": 0.6243617059507667,
-      "benchmark_sharpe": 0.6533800261086474,
+      "oos_return": 0.21434737773888313,
+      "sharpe": 0.3146606338491498,
+      "max_drawdown": -0.2750923832690909,
+      "benchmark_return": 0.6243618165095803,
+      "benchmark_sharpe": 0.6533802570197075,
       "status": "trailed benchmark"
     }
   ]
