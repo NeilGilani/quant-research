@@ -20,14 +20,14 @@ actually did on days that came later.
 ## Scoreboard
 
 <!--SCOREBOARD:START-->
-_Last run **2026-12-14** · data source: **real SPY daily (Yahoo)** · cost: 1&nbsp;bp per turnover · benchmark: buy &amp; hold SPY._
+_Last run **2026-12-16** · data source: **real SPY daily (Yahoo)** · cost: 1&nbsp;bp per turnover · benchmark: buy &amp; hold SPY._
 
 | # | Strategy | Author | Locked | OOS window | OOS return | Sharpe | Max DD | vs B&H | Status |
 |--:|---|---|:--:|:--:|--:|--:|--:|--:|:--|
-| 1 | Buy & Hold | Martingale | `2022-01-01` | 1241d from 2022-01-03 | +55.5% | 0.60 | -24.5% | — | _benchmark_ |
-| 2 | Time-Series Momentum (60d) | Martingale | `2022-01-01` | 1241d from 2022-01-03 | +26.6% | 0.36 | -27.5% | -0.24 | trailed benchmark |
-| 3 | SMA Crossover (20/100) | Martingale | `2022-01-01` | 1241d from 2022-01-03 | +9.0% | 0.19 | -32.9% | -0.41 | trailed benchmark |
-| 4 | Mean Reversion (1d reversal) | Martingale | `2022-01-01` | 1241d from 2022-01-03 | -0.5% | 0.08 | -28.4% | -0.52 | trailed benchmark |
+| 1 | Buy & Hold | Martingale | `2022-01-01` | 1243d from 2022-01-03 | +55.2% | 0.59 | -24.5% | — | _benchmark_ |
+| 2 | Time-Series Momentum (60d) | Martingale | `2022-01-01` | 1243d from 2022-01-03 | +26.8% | 0.36 | -27.5% | -0.23 | trailed benchmark |
+| 3 | SMA Crossover (20/100) | Martingale | `2022-01-01` | 1243d from 2022-01-03 | +9.2% | 0.19 | -32.9% | -0.41 | trailed benchmark |
+| 4 | Mean Reversion (1d reversal) | Martingale | `2022-01-01` | 1243d from 2022-01-03 | -0.7% | 0.08 | -28.4% | -0.52 | trailed benchmark |
 <!--SCOREBOARD:END-->
 
 *Sharpe is the annualised return-to-risk ratio (higher is better; ~0.6 is roughly
