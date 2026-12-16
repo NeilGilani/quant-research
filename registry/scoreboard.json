@@ -12,11 +12,11 @@
       "file": "buy_and_hold.py",
       "oos_start": "2022-01-03",
       "oos_days": 1241,
-      "oos_return": 0.5553125487230617,
-      "sharpe": 0.5979745743266875,
-      "max_drawdown": -0.2450393493853541,
+      "oos_return": 0.5553125486912815,
+      "sharpe": 0.5979747416530048,
+      "max_drawdown": -0.24503934940078065,
       "benchmark_return": 0.5554681476431695,
-      "benchmark_sharpe": 0.5980904124618971,
+      "benchmark_sharpe": 0.5980905799145284,
       "status": "benchmark"
     },
     {
@@ -28,11 +28,11 @@
       "file": "mean_reversion.py",
       "oos_start": "2022-01-03",
       "oos_days": 1241,
-      "oos_return": -0.0048042535452279544,
-      "sharpe": 0.08178662355740693,
-      "max_drawdown": -0.2835652582669306,
+      "oos_return": -0.004807471417261677,
+      "sharpe": 0.08178285702944965,
+      "max_drawdown": -0.28356444599418684,
       "benchmark_return": 0.5554681476431695,
-      "benchmark_sharpe": 0.5980904124618971,
+      "benchmark_sharpe": 0.5980905799145284,
       "status": "trailed benchmark"
     },
     {
@@ -44,11 +44,11 @@
       "file": "sma_crossover.py",
       "oos_start": "2022-01-03",
       "oos_days": 1241,
-      "oos_return": 0.09024634337650639,
-      "sharpe": 0.18815474810786065,
-      "max_drawdown": -0.32892521571763456,
+      "oos_return": 0.09024710063220542,
+      "sharpe": 0.18815555231200146,
+      "max_drawdown": -0.3289251727680409,
       "benchmark_return": 0.5554681476431695,
-      "benchmark_sharpe": 0.5980904124618971,
+      "benchmark_sharpe": 0.5980905799145284,
       "status": "trailed benchmark"
     },
     {
@@ -60,11 +60,11 @@
       "file": "ts_momentum.py",
       "oos_start": "2022-01-03",
       "oos_days": 1241,
-      "oos_return": 0.2663084500045012,
-      "sharpe": 0.3610031930032515,
-      "max_drawdown": -0.27509363627974404,
+      "oos_return": 0.2663093812935762,
+      "sharpe": 0.36100411259670023,
+      "max_drawdown": -0.2750927696462384,
       "benchmark_return": 0.5554681476431695,
-      "benchmark_sharpe": 0.5980904124618971,
+      "benchmark_sharpe": 0.5980905799145284,
       "status": "trailed benchmark"
     }
   ]
