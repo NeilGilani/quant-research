@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "data_source": "real SPY daily (Yahoo)",
   "cost_bps_per_turnover": 1.0,
   "entries": [
@@ -11,12 +11,12 @@
       "hypothesis": "Hold the index. Do nothing. This is the bar.",
       "file": "buy_and_hold.py",
       "oos_start": "2022-01-03",
-      "oos_days": 1251,
-      "oos_return": 0.6472815762693858,
-      "sharpe": 0.6589588417184076,
-      "max_drawdown": -0.24503936901769474,
-      "benchmark_return": 0.6474463760933193,
-      "benchmark_sharpe": 0.6590736164344309,
+      "oos_days": 1252,
+      "oos_return": 0.6338572405723819,
+      "sharpe": 0.6492192626838265,
+      "max_drawdown": -0.24503966024102342,
+      "benchmark_return": 0.6340206974010199,
+      "benchmark_sharpe": 0.6493339558187815,
       "status": "benchmark"
     },
     {
@@ -27,12 +27,12 @@
       "hypothesis": "Yesterday's move reverses: buy after a down day, sell after an up day.",
       "file": "mean_reversion.py",
       "oos_start": "2022-01-03",
-      "oos_days": 1251,
-      "oos_return": -0.05724115768105764,
-      "sharpe": 0.020173906299266367,
-      "max_drawdown": -0.2835627685884965,
-      "benchmark_return": 0.6474463760933193,
-      "benchmark_sharpe": 0.6590736164344309,
+      "oos_days": 1252,
+      "oos_return": -0.0649274916898348,
+      "sharpe": 0.01085113777562735,
+      "max_drawdown": -0.2835646423019743,
+      "benchmark_return": 0.6340206974010199,
+      "benchmark_sharpe": 0.6493339558187815,
       "status": "trailed benchmark"
     },
     {
@@ -43,12 +43,12 @@
       "hypothesis": "When the 20-day average is above the 100-day average, the trend continues.",
       "file": "sma_crossover.py",
       "oos_start": "2022-01-03",
-      "oos_days": 1251,
-      "oos_return": 0.027550279085484464,
-      "sharpe": 0.11962887471283472,
-      "max_drawdown": -0.328925027125773,
-      "benchmark_return": 0.6474463760933193,
-      "benchmark_sharpe": 0.6590736164344309,
+      "oos_days": 1252,
+      "oos_return": 0.03592264932785594,
+      "sharpe": 0.12886556754171602,
+      "max_drawdown": -0.3289253094823311,
+      "benchmark_return": 0.6340206974010199,
+      "benchmark_sharpe": 0.6493339558187815,
       "status": "trailed benchmark"
     },
     {
@@ -59,12 +59,12 @@
       "hypothesis": "A positive trailing 60-day return predicts a positive next day.",
       "file": "ts_momentum.py",
       "oos_start": "2022-01-03",
-      "oos_days": 1251,
-      "oos_return": 0.19348699604101016,
-      "sharpe": 0.29075899177455844,
-      "max_drawdown": -0.27509312146455245,
-      "benchmark_return": 0.6474463760933193,
-      "benchmark_sharpe": 0.6590736164344309,
+      "oos_days": 1252,
+      "oos_return": 0.20321496295943886,
+      "sharpe": 0.2998973217579587,
+      "max_drawdown": -0.2750926348124417,
+      "benchmark_return": 0.6340206974010199,
+      "benchmark_sharpe": 0.6493339558187815,
       "status": "trailed benchmark"
     }
   ]
